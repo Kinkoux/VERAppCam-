@@ -1,0 +1,22 @@
+# PyInstaller output
+dist/
+build/
+*.spec
+
+# Model file (too large for git, downloaded at setup)
+hand_landmarker.task
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temp/log files
+*.txt
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/

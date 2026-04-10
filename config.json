@@ -1,0 +1,141 @@
+{
+  "gestures": {
+    "fist": {
+      "name": "Fist",
+      "emoji": "✊",
+      "fingers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "command": "media:mute",
+      "enabled": true,
+      "description": "Close all fingers"
+    },
+    "point": {
+      "name": "Point",
+      "emoji": "☝️",
+      "fingers": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "command": "media:volume_up",
+      "enabled": true,
+      "description": "Extend index finger only"
+    },
+    "peace": {
+      "name": "Peace",
+      "emoji": "✌️",
+      "fingers": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "command": "media:volume_down",
+      "enabled": true,
+      "description": "Extend index and middle fingers"
+    },
+    "three": {
+      "name": "Three",
+      "emoji": "🤟",
+      "fingers": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "command": "media:next_track",
+      "enabled": true,
+      "description": "Extend index, middle, ring fingers"
+    },
+    "four": {
+      "name": "Four",
+      "emoji": "🖖",
+      "fingers": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "command": "media:prev_track",
+      "enabled": true,
+      "description": "Extend all except thumb"
+    },
+    "open_hand": {
+      "name": "Open Hand",
+      "emoji": "🖐️",
+      "fingers": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "command": "media:play_pause",
+      "enabled": true,
+      "description": "All fingers extended"
+    },
+    "thumbs_up": {
+      "name": "Thumbs Up",
+      "emoji": "👍",
+      "fingers": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "command": "key:win+shift+s",
+      "enabled": true,
+      "description": "Only thumb extended"
+    },
+    "pinky": {
+      "name": "Pinky",
+      "emoji": "🤙",
+      "fingers": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "command": "key:ctrl+z",
+      "enabled": true,
+      "description": "Only pinky extended"
+    },
+    "swipe_left": {
+      "name": "Swipe Left",
+      "emoji": "⟵",
+      "type": "swipe",
+      "command": "media:next_track",
+      "enabled": true,
+      "description": "Swipe hand right-to-left (sagdan sola)"
+    },
+    "swipe_right": {
+      "name": "Swipe Right",
+      "emoji": "⟶",
+      "type": "swipe",
+      "command": "media:prev_track",
+      "enabled": true,
+      "description": "Swipe hand left-to-right (soldan saga)"
+    }
+  },
+  "settings": {
+    "camera_index": 0,
+    "hold_duration": 1.0,
+    "cooldown": 2.0,
+    "confidence": 0.75,
+    "show_preview": true,
+    "preview_opacity": 0.85,
+    "start_minimized": true
+  }
+}
